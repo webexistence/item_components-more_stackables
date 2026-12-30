@@ -1,5 +1,5 @@
 {
-  "targets": [
+  "elements": [
     "#minecraft:boats",
     "minecraft:minecart",
     "minecraft:chest_minecart",
@@ -7,7 +7,7 @@
     "minecraft:hopper_minecart",
     "minecraft:tnt_minecart"
   ],
-  "components": {
+  "patch": {
     "minecraft:max_stack_size": 4
   }
 }

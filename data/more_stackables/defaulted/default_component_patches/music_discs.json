@@ -1,5 +1,5 @@
 {
-  "targets": [
+  "elements": [
     "#minecraft:creeper_drop_music_discs",
     "minecraft:music_disc_pigstep",
     "minecraft:music_disc_otherside",
@@ -9,9 +9,10 @@
     "minecraft:music_disc_creator_music_box",
     "minecraft:music_disc_precipice",
     "minecraft:music_disc_tears",
-    "minecraft:music_disc_lava_chicken"
+    "minecraft:music_disc_lava_chicken",
+    "minecraft:music_disc_bounce"
   ],
-  "components": {
+  "patch": {
     "minecraft:max_stack_size": 16
   }
 }

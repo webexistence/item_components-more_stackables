@@ -1,6 +1,0 @@
-{
-  "targets": "minecraft:spyglass",
-  "components": {
-    "minecraft:max_stack_size": 16
-  }
-}

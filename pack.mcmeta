@@ -1,7 +1,7 @@
 {
-	"pack": {
-		"pack_format": 48,
-		"description": "more stackable items. Requires the mod 'Item Components' by boyonk.",
-		"supported_formats": [48, 999]
-	}
+  "pack": {
+    "description": "more stackable items. Requires the mod 'Defaulted' by Alexandra-Myers.",
+    "min_format": [107, 1],
+    "max_format": [107, 1]
+  }
 }

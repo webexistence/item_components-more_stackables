@@ -1,0 +1,6 @@
+{
+  "elements": "minecraft:enchanted_book",
+  "patch": {
+    "minecraft:max_stack_size": 4
+  }
+}

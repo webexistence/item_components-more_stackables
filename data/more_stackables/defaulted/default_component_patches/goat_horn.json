@@ -1,0 +1,6 @@
+{
+  "elements": "minecraft:goat_horn",
+  "patch": {
+    "minecraft:max_stack_size": 16
+  }
+}

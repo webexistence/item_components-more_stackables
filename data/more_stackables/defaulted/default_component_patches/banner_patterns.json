@@ -1,5 +1,5 @@
 {
-  "targets": [
+  "elements": [
     "minecraft:field_masoned_banner_pattern",
     "minecraft:bordure_indented_banner_pattern",
     "minecraft:flower_banner_pattern",
@@ -9,9 +9,11 @@
     "minecraft:globe_banner_pattern",
     "minecraft:piglin_banner_pattern",
     "minecraft:flower_banner_pattern",
+    "minecraft:guster_banner_pattern",
+    "minecraft:flow_banner_pattern",
     "minecraft:guster_banner_pattern"
   ],
-  "components": {
+  "patch": {
     "minecraft:max_stack_size": 64
   }
 }
